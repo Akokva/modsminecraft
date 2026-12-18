@@ -1,0 +1,19 @@
+{
+  "itemGroup.traveler": "Путешественник",
+  "item.traveler.backpack.name": "Рюкзак",
+  "item.traveler.waypoint_compass.name": "Компас-метка",
+  "block.traveler.tent.name": "Шатёр",
+  "block.traveler.trail_campfire.name": "Походный костёр",
+  "container.traveler.backpack": "Рюкзак",
+  "screen.traveler.compass": "Компас-метка",
+  "screen.traveler.select": "Выбрать",
+  "screen.traveler.delete": "Удалить",
+  "screen.traveler.add_marker": "Сохранить текущую позицию",
+  "screen.traveler.no_markers": "Меток пока нет — сохраните позицию",
+  "text.traveler.marker": "Метка (%s, %s)",
+  "text.traveler.hud": "%1$s — %2$s м",
+  "message.traveler.tent_spawn": "Точка возрождения установлена: шатёр",
+  "message.traveler.campfire.unlit": "Костёр погашен — подбросьте уголь",
+  "message.traveler.compass.marker_added": "Метка (%s, %s) сохранена",
+  "message.traveler.compass.full": "Достигнут предел меток (8)"
+}
