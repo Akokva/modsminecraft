@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "traveler:block/trail_campfire"
+    },
+    "lit=true": {
+      "model": "traveler:block/trail_campfire_lit"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "traveler:block/tent"
+    },
+    "facing=east": {
+      "model": "traveler:block/tent",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "traveler:block/tent",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "traveler:block/tent",
+      "y": 270
+    }
+  }
+}

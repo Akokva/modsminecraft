@@ -1,0 +1,19 @@
+{
+  "itemGroup.traveler": "Traveler",
+  "item.traveler.backpack.name": "Backpack",
+  "item.traveler.waypoint_compass.name": "Waypoint Compass",
+  "block.traveler.tent.name": "Tent",
+  "block.traveler.trail_campfire.name": "Trail Campfire",
+  "container.traveler.backpack": "Backpack",
+  "screen.traveler.compass": "Waypoint Compass",
+  "screen.traveler.select": "Select",
+  "screen.traveler.delete": "Delete",
+  "screen.traveler.add_marker": "Save current position",
+  "screen.traveler.no_markers": "No markers yet — save your position",
+  "text.traveler.marker": "Marker (%s, %s)",
+  "text.traveler.hud": "%1$s — %2$s m",
+  "message.traveler.tent_spawn": "Respawn point set: tent",
+  "message.traveler.campfire.unlit": "The campfire is out — add coal",
+  "message.traveler.compass.marker_added": "Marker (%s, %s) saved",
+  "message.traveler.compass.full": "Marker limit reached (8)"
+}
